@@ -40,4 +40,4 @@ Currently exploring how AI and digital tools can make HR operations smarter and 
 
 ---
 
-📍 Beijing · 📬 30843569@qq.com
+📍 Beijing · 📬 summer-c.wu@hotmail.com
